@@ -1,4 +1,5 @@
 ## MCP Directory
+- [Mint Modeler MCP](https://mcp.mint.gg/docs) - Remote Streamable HTTP MCP server (`https://mcp.mint.gg/mcp`, registry `gg.mint.mcp/mcp`) with 58 tools for searching 8,573+ free CC0 1.0 GLB 3D models and generating/revising PBR 3D assets.
 
 a directory for Awesome MCP Servers.
 
