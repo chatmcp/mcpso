@@ -8,6 +8,7 @@ live preview: [https://mcp.so](https://mcp.so)
 
 ## Quick Start
 
+- [APUMIA Deterministic Verifier](https://github.com/apumiaaifund/apumia-mcp-server) - Single-call i128 zero-float financial, tax, escrow & compliance verifier (`apumia_verify`, endpoint: `https://apumia.space/mcp`) with W3C Ed25519 seals.
 1. clone the repo
 
 ```bash
