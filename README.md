@@ -1,4 +1,5 @@
 ## MCP Directory
+- [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) - MIT-licensed MCP servers (keyless hosted docs at `https://imbawallet.com/mcp/docs` + Ed25519 prepaid spend at `https://imbawallet.com/mcp/spend`) and OpenAPI 3.0.3 for autonomous virtual Visa/Mastercard cards, 150+ country travel eSIMs, and 20,000+ gift cards with zero crypto-withdrawal endpoints.
 
 a directory for Awesome MCP Servers.
 
