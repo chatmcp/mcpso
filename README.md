@@ -1,4 +1,5 @@
 ## MCP Directory
+- [UnitX Financial OS MCP](https://github.com/unitxfi/unitx-mcp) - Remote Streamable HTTP MCP server (`https://unitxfi.com/mcp`, Official MCP Registry `io.github.unitxfi/unitx-mcp` v2.4.0) with 50 non-custodial financial tools: Hyperliquid auditing & risk-caged execution, Polymarket CLOB V2 & Brier scoring, Φ-GDI tail-risk stress testing, 15 bps backtesting, and Sensum PIT verification.
 
 a directory for Awesome MCP Servers.
 
