@@ -9,18 +9,16 @@ export async function POST(req: Request) {
   try {
     let projects: Project[] = await req.json();
 
-    const parsedProjects = projects.map((p) => parseProject(p));
-    if (!parsedProjects) {
-      return respErr("invalid project");
+    const parsedProjects = projects.map((p) => parseProject(p)).filter(Boolean);
+    if (parsedProjects.length === 0) {
+      return respErr("no valid projects found");
     }
 
     const savedProjects = await Promise.all(
-      parsedProjects
-        .filter((p): p is Project => p !== undefined)
-        .map(saveProject)
+      parsedProjects.map(saveProject)
     );
-    if (!savedProjects) {
-      return respErr("save project failed");
+    if (!savedProjects.every(Boolean)) {
+      return respErr("some projects failed to save");
     }
 
     return respData(savedProjects);
