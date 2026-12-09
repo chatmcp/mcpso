@@ -1,4 +1,5 @@
 ## MCP Directory
+- [EDmedPrices.com US ED Cash Price MCP](https://github.com/founden-bot/edmedprices-mcp) - Free, keyless Streamable HTTP remote MCP server (`https://edmedprices.com/api/mcp`, Official MCP Registry `com.edmedprices/ed-prices`), public JSON API (`/api/v1/prices`, OpenAPI 3.1), CC BY 4.0 cash-price dataset (`/data`), and zero-JS embeddable price index widget (`/embed/price-index`) comparing dated per-dose US cash prices for sildenafil, tadalafil, daily 5 mg, vardenafil, avanafil, and chewable ED treatments across 40+ US clinics and cash pharmacies.
 
 a directory for Awesome MCP Servers.
 
