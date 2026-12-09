@@ -1,4 +1,5 @@
 ## MCP Directory
+- [ClearStream Real-Time Web Data MCP](https://github.com/badisimo99/clearstream-mcp) - Pure-HTTP (`256 MB`, zero browser) open-source & hosted Streamable HTTP MCP server (`https://mcp.apify.com/?tools=clearstream/youtube-transcript-chapters-mcp,clearstream/linkedin-jobs-realtime-api,clearstream/google-ads-transparency-api,clearstream/linkedin-company-scraper-api,clearstream/youtube-channel-search-api`, Official MCP Registry `io.github.badisimo99/clearstream-mcp`) for YouTube transcripts/RAG chunks, LinkedIn jobs & company enrichment, Google Ads Transparency spy, and YouTube channel search.
 
 a directory for Awesome MCP Servers.
 
