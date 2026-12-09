@@ -1,4 +1,5 @@
 ## MCP Directory
+- [StartupPerks MCP](https://startupperks.co/mcp-server) - Remote Streamable HTTP MCP server (`https://startupperks.co/mcp`, Official MCP Registry `co.startupperks/startup-perks` v1.0.1) for matching startups to 3,000+ verified credit, cloud, banking, and software perk programs by stage, funding, and burn.
 
 a directory for Awesome MCP Servers.
 
