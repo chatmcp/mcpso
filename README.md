@@ -52,6 +52,7 @@ open [http://localhost:3000](http://localhost:3000) in your browser
 
 ## Community
 
+- [OLEG Verification & Security Audit (x402 MCP)](https://github.com/foredstudio/oleg-x402-tools) - Remote Streamable HTTP MCP server (`https://x402.fored.id/mcp`) with 90 Base USDC x402 v2 security, Web3, and DevSecOps audit endpoints ($0.02-$0.10/call) plus 86 free `sample_*` preview tools (live & approved on mcpservers.org).
 - [MCP Server Telegram](https://t.me/+N0gv4O9SXio2YWU1)
 - [MCP Server Discord](https://discord.gg/RsYPRrnyqg)
 - [ChatMCP Official Twitter](https://x.com/chatmcp)
