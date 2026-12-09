@@ -1,4 +1,5 @@
 ## MCP Directory
+- [FarOut MCP](https://farout.now/mcp-server) - Remote Streamable HTTP MCP server (`https://farout.now/api/mcp`, Official MCP Registry `now.farout/experiences` v1.1.0) with 7 read-only tools for searching 655+ verified expeditions, comparing operators, estimating itemized 2027 trek & polar budgets, and checking 2027 permit windows.
 
 a directory for Awesome MCP Servers.
 
