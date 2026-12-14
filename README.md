@@ -1,4 +1,5 @@
 ## MCP Directory
+- [World Bank Procurement Tenders & Project Budgets (MCP-ready)](https://apify.com/omnilertlab/world-bank-procurement-mcp) - Search live World Bank procurement notices (bids, EOIs, awards) with buyer contacts, cleaned notice text and the parent project budget. Plain HTTP, no browser. Works as a Remote Streamable HTTP Apify MCP tool (`https://mcp.apify.com?actors=omnilertlab/world-bank-procurement-mcp`, tool `search_world_bank_tenders`, schema pinned at `https://ledger.omnilert.tech`).
 
 a directory for Awesome MCP Servers.
 
