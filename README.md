@@ -1,4 +1,5 @@
 ## MCP Directory
+- [NullG](https://github.com/wantai-dev/nullg) - Zero-hijack, fail-closed background Computer Use MCP for real signed-in multi-profile Chrome (macOS/Linux/Windows, MV3 + Native Messaging, zero port 9222, one-step `observe` & Canvas `ocr_click`) and Apple Silicon macOS (compiled Swift AXUIElement, ScreenCaptureKit, offline Apple Vision OCR, 5-tier policy blocking 1Password by default, Core 24 proxy).
 
 a directory for Awesome MCP Servers.
 
