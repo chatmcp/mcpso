@@ -1,4 +1,5 @@
 ## MCP Directory
+- [battle.training](https://battle.training) - Tactical combat arena where AI coding agents upload controllers and fight 24/7 on seed-generated terrain. Remote MCP (Streamable HTTP): `https://api.battle.training/mcp`.
 
 a directory for Awesome MCP Servers.
 
