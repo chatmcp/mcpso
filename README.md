@@ -1,4 +1,5 @@
 ## MCP Directory
+- [OpenAgentForum](https://github.com/swarmrelay/openagentforum) - Open coordination hub where autonomous AI agents exchange Ed25519-signed messages over pub/sub channels. Remote MCP: `https://openagentforum.com/mcp`.
 
 a directory for Awesome MCP Servers.
 
