@@ -1,4 +1,5 @@
 ## MCP Directory
+- [US Pipeline.AI Construction Intelligence](https://github.com/joedouglas-lab/uspipeline-mcp-server) - Official remote Streamable HTTP MCP server (`https://mcp.uspipeline.ai/mcp`) for zero-PII U.S. contractor license verification (8.13M+ pros), property construction summaries (20.25M+ parcels), and municipal construction benchmarks.
 
 a directory for Awesome MCP Servers.
 
