@@ -1,4 +1,5 @@
 ## MCP Directory
+- [Photeo](https://github.com/seefelder/photeo-mcp) - Official remote Streamable HTTP MCP server (`https://photeo.fm/mcp`, OAuth 2.1 / PKCE) for creating original studio songs from photos or prompts, synced karaoke lyrics, playable MIDI/sheet music, and 13 ad-free 24/7 radio channels.
 
 a directory for Awesome MCP Servers.
 
