@@ -1,4 +1,5 @@
-## MCP Directory
+﻿## MCP Directory
+- [Nexus Protocol (nexus-agent-mcp)](https://github.com/xity4uu-a11y/nexus-protocol/tree/main/mcp) - Zero-dependency stdio MCP server giving autonomous AI agents AegisGate hard USD spend guardrails, persistent RFC 8032 Ed25519 Agent DID identity, peer execution receipts, HTTP 402 / x402 voucher signing with HTTP 409 anti-replay, TrustRank-402 scoring, and 3-tier governed RSI gates.
 
 a directory for Awesome MCP Servers.
 
