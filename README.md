@@ -1,4 +1,5 @@
 ## MCP Directory
+- [PhoneOnPC MCP (adanuk231/phoneonpc-mcp)](https://github.com/adanuk231/phoneonpc-mcp) - Windows MCP server for real stock iPhone, iPad, and Android control (no Mac, no Xcode, no jailbreak): 39 tools for live screen capture, ACR UI vision, Bluetooth LE HID taps/typing, atomic screen recording, and multi-finger gestures.
 
 a directory for Awesome MCP Servers.
 
