@@ -1,5 +1,6 @@
 ## MCP Directory
 
+- [Vesper by SypherScore MCP (sdsaw3/perp-dex-analytics-toolkit)](https://sypherscore.com/mcp) - Read-only Streamable HTTP MCP server (9 tools, no API key) for 29-venue perpetual DEX funding rates, 23 24/7 stock/index/metal perps, real execution CPM benchmarks (206,974 rounds), and Imperial Solana Legatus points math.
 a directory for Awesome MCP Servers.
 
 live preview: [https://mcp.so](https://mcp.so)
