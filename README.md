@@ -1,4 +1,5 @@
 ## MCP Directory
+- [FinOps Studio — 12 Banking, Payroll, Treasury & EU E-Invoice MCP Tools](https://geornaden.github.io/finops-studio/) - Deterministic validator & generator for US 94-char NACHA ACH, Positive Pay, BAI2, SEPA pain.001/008/002, EU Peppol/XRechnung/Factur-X, DATEV EXTF, Australian ABA, UK BACS 18 & Canadian CPA-005. Remote Streamable HTTP MCP (`https://finops-rapidapi-edge.ria-rader.workers.dev/public-mcp`) & Local stdio (`npx -y github:Geornaden/finops-studio mcp`).
 
 a directory for Awesome MCP Servers.
 
