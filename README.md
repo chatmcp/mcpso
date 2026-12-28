@@ -1,4 +1,5 @@
 ## MCP Directory
+- [Neuramance Verify — US Federal Compliance Verification MCP (5 Tools, 0-Import Wasm64)](https://verify.neuramance.com) - Deterministic OFAC/BIS sanctions, HHS OIG LEIE/NPI, SEC EDGAR XBRL, openFDA recalls & eCFR verification with canonical SHA-256 receipts. Live Streamable HTTP MCP (`https://verify.neuramance.com/mcp`, no auth required for free tier) & open-source stdio CLI (`https://github.com/NeuramanceHQ/neuramance-verify-cli`).
 
 a directory for Awesome MCP Servers.
 
