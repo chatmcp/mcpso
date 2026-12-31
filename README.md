@@ -1,4 +1,5 @@
 ## MCP Directory
+- [Causivo Brain — Cross-Agent Persistent Memory & Guardrails MCP](https://www.causivo.ai/brain/) - Isolated per-tenant SQLite WAL + FTS5 memory plane with keyed truth, cross-agent task handoffs, and preflight safety guardrails (7 tools) for Claude Code, Codex CLI, Cursor, Windsurf, and Gemini CLI. Live Streamable HTTP MCP (`https://www.causivo.ai/api/brain/mcp`, free tier available) & open-source zero-dep CLI (`https://github.com/waynefu001/causivo-brain-mcp`).
 
 a directory for Awesome MCP Servers.
 
