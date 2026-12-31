@@ -1,4 +1,5 @@
 ## MCP Directory
+- [WareRushAI — 60+ EU Couriers & AWB Automation MCP](https://warerushai.com) - Official remote Streamable HTTP MCP server (`com.warerushai/warerushai`) exposing 60+ European parcel carriers (GLS, DPD, DHL, Packeta, FoxPost, MPL, InPost) for instant AWB label generation, pickup scheduling, and parcel tracking.
 
 a directory for Awesome MCP Servers.
 
