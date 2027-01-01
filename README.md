@@ -1,4 +1,5 @@
 ## MCP Directory
+- [PandorLabs — Managed Web Datasets & Scraping MCP Server](https://www.pandorlabs.com/mcp) - Remote Streamable HTTP MCP server (`https://api.pandorlabs.com/v1/mcp`) exposing 14 tools to search pre-built web datasets (social media, news, jobs, reviews, prices, B2B leads, real estate, crypto), preview and buy CSV/JSONL downloads, run live scrapers, and create price alerts.
 
 a directory for Awesome MCP Servers.
 
